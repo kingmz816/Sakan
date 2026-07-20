@@ -1,0 +1,9 @@
+{
+  "namespace": "Sakan",
+  "source": "demo@0.0.0",
+  "shape": "package",
+  "provider": "MemoryRouter",
+  "componentCount": 6,
+  "skippedStoryIds": [],
+  "runtimeFontPrefixes": []
+}

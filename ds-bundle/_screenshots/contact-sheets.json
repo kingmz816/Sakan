@@ -1,0 +1,13 @@
+[
+  {
+    "sheet": 1,
+    "components": [
+      "FilterBar",
+      "ListingCard",
+      "MapView",
+      "PhotoCarousel",
+      "SkeletonCard",
+      "VerifiedBadge"
+    ]
+  }
+]
