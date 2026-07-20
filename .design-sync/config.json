@@ -1,0 +1,23 @@
+{
+  "projectId": "cd0a0031-9bb6-4ab8-a7c4-127573ece0ff",
+  "shape": "package",
+  "pkg": "demo",
+  "globalName": "Sakan",
+  "srcDir": "src/components",
+  "componentSrcMap": {
+    "ListingCard": "src/components/ListingCard.jsx",
+    "FilterBar": "src/components/FilterBar.jsx",
+    "VerifiedBadge": "src/components/VerifiedBadge.jsx",
+    "MapView": "src/components/MapView.jsx",
+    "SkeletonCard": "src/components/SkeletonCard.jsx",
+    "PhotoCarousel": "src/components/PhotoCarousel.jsx"
+  },
+  "cssEntry": "src/index.css",
+  "tokensPkg": "leaflet",
+  "tokensGlob": "dist/leaflet.css",
+  "provider": {
+    "component": "MemoryRouter"
+  },
+  "extraEntries": ["react-router-dom"],
+  "readmeHeader": ".design-sync/conventions.md"
+}
