@@ -7,14 +7,14 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+node_modules/
 dist
 dist-ssr
 *.local
 
 # design-sync
 .ds-sync/
-ds-bundle/
+.ds-bundle/
 .design-sync/.cache/
 .design-sync/learnings/
 .design-sync/node_modules
